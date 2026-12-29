@@ -651,7 +651,7 @@ Next, configure NAPT and routing to N6 IP address of UPF.
 ## Build Open5GS, UPFs and PacketRusher
 
 Please refer to the following for building Open5GS, UPFs and PacketRusher respectively.
-- Open5GS v2.8.0 (2026.12.27) - https://open5gs.org/open5gs/docs/guide/02-building-open5gs-from-sources/
+- Open5GS v2.8.0 (2026.12.27) - https://github.com/s5uishida/install_open5gs_upf
 - free5GC UPF (go-upf) v1.4.0 (2026.12.24) - https://github.com/s5uishida/install_goupf
 - UPG-VPP v1.13.0 (2024.03.25) - https://github.com/s5uishida/install_vpp_upf_dpdk
 - eUPF v0.7.2 (2026.10.30) - https://github.com/s5uishida/install_eupf
