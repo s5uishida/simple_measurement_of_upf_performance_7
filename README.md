@@ -18,7 +18,7 @@ And this is a very simple measurement, and according to [this comment](https://g
 ## Table of Contents
 
 - [Simple Overview of UPF Performance Measurements](#overview)
-- [Changes in configuration files of Open5GS, free5GC, UPFs and PacketRusher](#changes)
+- [Changes in configuration files of Open5GS, UPFs and PacketRusher](#changes)
   - [Changes in configuration files of Open5GS 5GC C-Plane](#changes_cp_open5gs)
   - [Changes in configuration files of UPFs](#changes_up)
     - [a-1. Changes in configuration files of Open5GS 5GC UPF (TUN)](#changes_up_a1)
@@ -38,8 +38,8 @@ And this is a very simple measurement, and according to [this comment](https://g
   - [e-1. Network settings of OAI-CN5G-UPF (Simple Switch)](#network_settings_up_e1)
   - [e-2. Network settings of OAI-CN5G-UPF (eBPF/XDP)](#network_settings_up_e2)
   - [Network settings of Data Network Gateway](#network_settings_dn)
-- [Build Open5GS, free5GC, UPFs and PacketRusher](#build)
-- [Run Open5GS, free5GC and UPFs](#run)
+- [Build Open5GS, UPFs and PacketRusher](#build)
+- [Run Open5GS and UPFs](#run)
   - [Run UPFs](#run_up)
     - [a-1. Run Open5GS 5GC UPF (TUN)](#run_up_a1)
     - [a-2. Run Open5GS 5GC UPF (TAP)](#run_up_a2)
@@ -165,11 +165,10 @@ Please register the subscriber information on WebConsole of Open5GS.
 
 <a id="changes"></a>
 
-## Changes in configuration files of Open5GS, free5GC, UPFs and PacketRusher
+## Changes in configuration files of Open5GS, UPFs and PacketRusher
 
-Please refer to the following for building Open5GS, free5GC, UPFs and PacketRusher respectively.
+Please refer to the following for building Open5GS, UPFs and PacketRusher respectively.
 - Open5GS v2.8.0 (2026.12.27) - https://open5gs.org/open5gs/docs/guide/02-building-open5gs-from-sources/
-- free5GC v3.4.4 (2025.01.03) - https://free5gc.org/guide/
 - free5GC UPF (go-upf) v1.4.0 (2026.12.24) - https://free5gc.org/guide/
 - UPG-VPP v1.13.0 (2024.03.25) - https://github.com/s5uishida/install_vpp_upf_dpdk
 - eUPF v0.7.2 (2026.10.30) - https://github.com/s5uishida/install_eupf
@@ -649,22 +648,21 @@ Next, configure NAPT and routing to N6 IP address of UPF.
 
 <a id="build"></a>
 
-## Build Open5GS, free5GC, UPFs and PacketRusher
+## Build Open5GS, UPFs and PacketRusher
 
 Please refer to the following for building Open5GS, free5GC, UPFs and PacketRusher respectively.
 - Open5GS v2.8.0 (2026.12.27) - https://open5gs.org/open5gs/docs/guide/02-building-open5gs-from-sources/
-- free5GC v3.4.4 (2025.01.03) - https://free5gc.org/guide/
 - free5GC UPF (go-upf) v1.4.0 (2026.12.24) - https://github.com/s5uishida/install_goupf
 - UPG-VPP v1.13.0 (2024.03.25) - https://github.com/s5uishida/install_vpp_upf_dpdk
 - eUPF v0.7.2 (2026.10.30) - https://github.com/s5uishida/install_eupf
 - PacketRusher v2.0.0 (2026.10.07) - https://github.com/HewlettPackard/PacketRusher/wiki
 
-Install MongoDB on Open5GS and free5GC C-Plane machines.
+Install MongoDB on Open5GS C-Plane machine.
 [MongoDB Compass](https://www.mongodb.com/products/compass) is a convenient tool to look at the MongoDB database.
 
 <a id="run"></a>
 
-## Run Open5GS, free5GC and UPFs
+## Run Open5GS and UPFs
 
 First run each UPF, then each 5GC.
 Each UPF uses the same IP address, so start only the UPF you want to measure.
