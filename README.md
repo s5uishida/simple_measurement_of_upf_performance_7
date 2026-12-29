@@ -1193,7 +1193,7 @@ rtt min/avg/max/mdev = 0.307/0.368/0.452/0.047 ms
 
 </details>
 
-<details><summary>d. Ping and iPerf3 logs for eUPF v0.7.2</summary>
+<details><summary>d. Ping and iPerf3 logs for eUPF v0.7.2 (native mode)</summary>
 
 ```
 # iperf3 -c 192.168.16.152
