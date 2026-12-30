@@ -88,7 +88,7 @@ The UPFs used are as follows.
   gtp5g v0.10.3 (2026.11.30) - https://github.com/free5gc/gtp5g
 - UPG-VPP v1.13.0 (2024.03.25) - https://github.com/travelping/upg-vpp
 - eUPF v0.7.2 (2026.10.30) - https://github.com/edgecomllc/eupf
-- OAI-CN5G-UPF v2.2.1 (2026.12.21) - https://github.com/openairinterface/oai-cn5g-upf
+- OAI-CN5G-UPF v2.2.2 (2026.12.21) - https://github.com/openairinterface/oai-cn5g-upf
 
 Each VMs are as follows.
 | VM | SW & Role | IP address | OS | CPU | Mem | HDD |
@@ -105,7 +105,7 @@ Each VMs are as follows.
 | b | free5GC UPF<br>(go-upf) v1.4.0<br>***kernel module*** | 2026.12.24 | `475e0b8865aa14ac603e5b18a9acadf693c40fe6` | Ubuntu 26.04 |
 | c | UPG-VPP v1.13.0<br>***DPDK/VPP*** | 2024.03.25 | `dfdf64000566d35955d7c180720ff66086bd3572` | Ubuntu 24.04 |
 | d | eUPF v0.7.2<br>***eBPF/XDP*** | 2026.10.30 | `758ad14f6d350dafc2ff24b8bdcef3114415dfe6` | Ubuntu 26.04 |
-| e | OAI-CN5G-UPF v2.2.1<br>***eBPF/XDP*** | 2026.12.21 | `ed7ffc9573946b923feaccac9b81ec759fd9b16c` | Ubuntu 24.04 |
+| e | OAI-CN5G-UPF v2.2.2<br>***eBPF/XDP*** | 2026.12.21 | `ed7ffc9573946b923feaccac9b81ec759fd9b16c` | Ubuntu 24.04 |
 
 The network interfaces of each VM except VM-UP are as follows.
 | VM | Device | Model | Linux Bridge | IP address | Interface |
@@ -173,7 +173,7 @@ Please refer to the following for building Open5GS, UPFs and PacketRusher respec
 - free5GC UPF (go-upf) v1.4.0 (2026.12.24) - https://free5gc.org/guide/
 - UPG-VPP v1.13.0 (2024.03.25) - https://github.com/s5uishida/install_vpp_upf_dpdk
 - eUPF v0.7.2 (2026.10.30) - https://github.com/s5uishida/install_eupf
-- OAI-CN5G-UPF v2.2.1 (2026.12.21) - https://github.com/s5uishida/install_oai_upf
+- OAI-CN5G-UPF v2.2.2 (2026.12.21) - https://github.com/s5uishida/install_oai_upf
 - PacketRusher v2.0.0 (2026.10.07) - https://github.com/HewlettPackard/PacketRusher/wiki
 
 <a id="changes_cp_open5gs"></a>
@@ -664,6 +664,7 @@ Please refer to the following for building Open5GS, UPFs and PacketRusher respec
 - free5GC UPF (go-upf) v1.4.0 (2026.12.24) - https://github.com/s5uishida/install_goupf
 - UPG-VPP v1.13.0 (2024.03.25) - https://github.com/s5uishida/install_vpp_upf_dpdk
 - eUPF v0.7.2 (2026.10.30) - https://github.com/s5uishida/install_eupf
+- OAI-CN5G-UPF v2.2.2 (2026.12.21) - https://github.com/s5uishida/install_oai_upf
 - PacketRusher v2.0.0 (2026.10.07) - https://github.com/HewlettPackard/PacketRusher/wiki
 
 Install MongoDB on Open5GS C-Plane machine.
@@ -931,8 +932,8 @@ The measurements were taken in the following pattern:
 | b | free5GC UPF v1.4.0 | 2026.12.24 | S:5.15 Gbps<br>R:5.15 Gbps | S:2.83 Gbps<br>R:2.70 Gbps | 4.7 % | 0.484 |
 | c | UPG-VPP v1.13.0 | 2024.03.25 | S:4.91 Gbps<br>R:4.91 Gbps | S:2.31 Gbps<br>R:2.22 Gbps | 4.2 % | 0.368 |
 | d | eUPF v0.7.2 (native mode) | 2026.10.30 | S:6.32 Gbps<br>R:6.32 Gbps | S:2.41 Gbps<br>R:2.40 Gbps | 0.35 % | 0.497 |
-| e-1 | OAI-CN5G-UPF v2.2.1<br>(Simple Switch) | 2026.12.21 | S:1.86 Gbps<br>R:1.86 Gbps | S:2.91 Gbps<br>R:1.61 Gbps | 43 % | 0.579 |
-| e-2 | OAI-CN5G-UPF v2.2.1<br>(eBPF/XDP) | 2026.12.21 | S:6.66 Gbps<br>R:6.66 Gbps | S:2.60 Gbps<br>R:2.60 Gbps | 0.18 % | 0.517 |
+| e-1 | OAI-CN5G-UPF v2.2.2<br>(Simple Switch) | 2026.12.21 | S:1.86 Gbps<br>R:1.86 Gbps | S:2.91 Gbps<br>R:1.61 Gbps | 43 % | 0.579 |
+| e-2 | OAI-CN5G-UPF v2.2.2<br>(eBPF/XDP) | 2026.12.21 | S:6.66 Gbps<br>R:6.66 Gbps | S:2.60 Gbps<br>R:2.60 Gbps | 0.18 % | 0.517 |
 
 <details><summary>a-1. Ping and iPerf3 logs for Open5GS UPF v2.8.0 (TUN)</summary>
 
@@ -1271,7 +1272,7 @@ rtt min/avg/max/mdev = 0.410/0.497/0.586/0.056 ms
 
 </details>
 
-<details><summary>e-1. Ping and iPerf3 logs for OAI-CN5G-UPF v2.2.1 (Simple Switch)</summary>
+<details><summary>e-1. Ping and iPerf3 logs for OAI-CN5G-UPF v2.2.2 (Simple Switch)</summary>
 
 ```
 # iperf3 -c 192.168.16.152
@@ -1340,7 +1341,7 @@ rtt min/avg/max/mdev = 0.538/0.579/0.628/0.028 ms
 
 </details>
 
-<details><summary>e-2. Ping and iPerf3 logs for OAI-CN5G-UPF v2.2.1 (eBPF/XDP)</summary>
+<details><summary>e-2. Ping and iPerf3 logs for OAI-CN5G-UPF v2.2.2 (eBPF/XDP)</summary>
 
 ```
 # iperf3 -c 192.168.16.152
