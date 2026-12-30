@@ -100,10 +100,10 @@ Each VMs are as follows.
 **Each VM-UP(UPFs) are as follows.**
 | # | SW / *packet processing* | Date | Commit | OS |
 | --- | --- | --- | --- | --- |
-| a | Open5GS UPF v2.8.0<br>***user space*** | 2026.12.27 | `13585a34e3d5505dd86d2cdf78c91829f3936851` | Ubuntu 26.04 |
-| b | free5GC UPF<br>(go-upf) v1.4.0<br>***kernel module*** | 2026.12.24 | `88fbd8bb7b86761cbbcf1367acf2df7d81392ce3` | Ubuntu 26.04 |
+| a | Open5GS UPF v2.8.0<br>***user space*** | 2026.12.27 | `ea470c9482cce0df3f29db458289590dda70a75e` | Ubuntu 26.04 |
+| b | free5GC UPF<br>(go-upf) v1.4.0<br>***kernel module*** | 2026.12.24 | `475e0b8865aa14ac603e5b18a9acadf693c40fe6` | Ubuntu 26.04 |
 | c | UPG-VPP v1.13.0<br>***DPDK/VPP*** | 2024.03.25 | `dfdf64000566d35955d7c180720ff66086bd3572` | Ubuntu 24.04 |
-| d | eUPF v0.7.2<br>***eBPF/XDP*** | 2026.10.30 | `307b80aec8c7bc8fa376e03927c2f5c55a1fd687` | Ubuntu 26.04 |
+| d | eUPF v0.7.2<br>***eBPF/XDP*** | 2026.10.30 | `758ad14f6d350dafc2ff24b8bdcef3114415dfe6` | Ubuntu 26.04 |
 | e | OAI-CN5G-UPF v2.2.1<br>***eBPF/XDP*** | 2026.12.21 | `ed7ffc9573946b923feaccac9b81ec759fd9b16c` | Ubuntu 24.04 |
 
 The network interfaces of each VM except VM-UP are as follows.
