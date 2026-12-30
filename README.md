@@ -29,7 +29,8 @@ And this is a very simple measurement, and according to [this comment](https://g
     - [e-1. Changes in configuration files of OAI-CN5G-UPF (Simple Switch)](#changes_up_e1)
     - [e-2. Changes in configuration files of OAI-CN5G-UPF (eBPF/XDP)](#changes_up_e2)
   - [Changes in configuration files of PacketRusher](#changes_pr)
-- [Network settings of UPFs and Data Network Gateway](#network_settings)
+- [Network settings of PacketRusher, UPFs and Data Network Gateway](#network_settings)
+  - [Network settings of PacketRusher](#network_settings_pr)
   - [a-1. Network settings of Open5GS 5GC UPF (TUN)](#network_settings_up_a1)
   - [a-2. Network settings of Open5GS 5GC UPF (TAP)](#network_settings_up_a2)
   - [b. Network settings of free5GC 5GC UPF](#network_settings_up_b)
@@ -534,7 +535,16 @@ There is no change.
 
 <a id="network_settings"></a>
 
-## Network settings of UPFs and Data Network Gateway
+## Network settings of PacketRusher, UPFs and Data Network Gateway
+
+<a id="network_settings_pr"></a>
+
+### Network settings of PacketRusher
+
+Down the interface `ens18` of the VM2 to delete default GW.
+```
+# ip link set dev ens18 down
+```
 
 <a id="network_settings_up_a1"></a>
 
