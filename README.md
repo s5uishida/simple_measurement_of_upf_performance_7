@@ -113,7 +113,7 @@ The network interfaces of each VM except VM-UP are as follows.
 | VM1 | ens18 | VirtIO | vmbr1 | 10.0.0.111/24 | (NAPT NW) |
 | | ens19 | VirtIO | mgbr0 | 192.168.0.111/24 | (Mgmt NW) |
 | | ens20 | VirtIO | vmbr4 | 192.168.14.111/24 | N4 |
-| VM-DN | ens18 | VirtIO | vmbr1 | 10.0.0.152/24 | (NAPT NW) |
+| VM-DN | ~~ens18~~ | ~~VirtIO~~ | ~~vmbr1~~  | ~~10.0.0.152/24~~ | ~~(NAPT NW)~~ ***down*** |
 | | ens19 | VirtIO | mgbr0 | 192.168.0.152/24 | (Mgmt NW) |
 | | ens20 | VirtIO | vmbr6 | 192.168.16.152/24 | N6 ***(default GW for VM-UP)*** |
 | VM2 | ~~ens18~~ | ~~VirtIO~~ | ~~vmbr1~~  | ~~10.0.0.131/24~~ | ~~(NAPT NW)~~ ***down*** |
@@ -646,13 +646,12 @@ Next, down the interface `ens18` of the VM-DUT to delete default GW.
 
 ### Network settings of Data Network Gateway
 
-First, enable IPv4 Forwarding.
+First, down the interface `ens18` of the VM-DN to delete default GW.
 ```
-# sysctl -w net.ipv4.ip_forward=1
+# ip link set dev ens18 down
 ```
-Next, configure NAPT and routing to N6 IP address of UPF.
+Next, configure routing to N6 IP address of UPF.
 ```
-# iptables -t nat -A POSTROUTING -s 10.45.0.0/16 -j MASQUERADE
 # ip route add 10.45.0.0/16 via 192.168.16.151 dev ens20
 ```
 
