@@ -876,40 +876,40 @@ e.g.) The UPF used in the measurement below is eUPF v0.7.2.
 ```
 # ping 192.168.16.152 -c 10
 PING 192.168.16.152 (192.168.16.152) 56(84) bytes of data.
-64 bytes from 192.168.16.152: icmp_seq=1 ttl=64 time=0.410 ms
-64 bytes from 192.168.16.152: icmp_seq=2 ttl=64 time=0.547 ms
-64 bytes from 192.168.16.152: icmp_seq=3 ttl=64 time=0.586 ms
-64 bytes from 192.168.16.152: icmp_seq=4 ttl=64 time=0.555 ms
-64 bytes from 192.168.16.152: icmp_seq=5 ttl=64 time=0.543 ms
-64 bytes from 192.168.16.152: icmp_seq=6 ttl=64 time=0.450 ms
-64 bytes from 192.168.16.152: icmp_seq=7 ttl=64 time=0.451 ms
-64 bytes from 192.168.16.152: icmp_seq=8 ttl=64 time=0.515 ms
-64 bytes from 192.168.16.152: icmp_seq=9 ttl=64 time=0.445 ms
-64 bytes from 192.168.16.152: icmp_seq=10 ttl=64 time=0.471 ms
+64 bytes from 192.168.16.152: icmp_seq=1 ttl=64 time=0.502 ms
+64 bytes from 192.168.16.152: icmp_seq=2 ttl=64 time=0.502 ms
+64 bytes from 192.168.16.152: icmp_seq=3 ttl=64 time=0.482 ms
+64 bytes from 192.168.16.152: icmp_seq=4 ttl=64 time=0.514 ms
+64 bytes from 192.168.16.152: icmp_seq=5 ttl=64 time=0.451 ms
+64 bytes from 192.168.16.152: icmp_seq=6 ttl=64 time=0.543 ms
+64 bytes from 192.168.16.152: icmp_seq=7 ttl=64 time=0.492 ms
+64 bytes from 192.168.16.152: icmp_seq=8 ttl=64 time=0.441 ms
+64 bytes from 192.168.16.152: icmp_seq=9 ttl=64 time=0.481 ms
+64 bytes from 192.168.16.152: icmp_seq=10 ttl=64 time=0.467 ms
 
 --- 192.168.16.152 ping statistics ---
-10 packets transmitted, 10 received, 0% packet loss, time 9242ms
-rtt min/avg/max/mdev = 0.410/0.497/0.586/0.056 ms
+10 packets transmitted, 10 received, 0% packet loss, time 9193ms
+rtt min/avg/max/mdev = 0.441/0.487/0.543/0.028 ms
 ```
 ```
 # iperf3 -c 192.168.16.152
 Connecting to host 192.168.16.152, port 5201
-[  5] local 10.45.0.2 port 51356 connected to 192.168.16.152 port 5201
+[  5] local 10.45.0.2 port 48486 connected to 192.168.16.152 port 5201
 [ ID] Interval           Transfer     Bitrate         Retr  Cwnd
-[  5]   0.00-1.00   sec   771 MBytes  6.47 Gbits/sec   34    956 KBytes       
-[  5]   1.00-2.00   sec   782 MBytes  6.55 Gbits/sec   35    902 KBytes       
-[  5]   2.00-3.00   sec   733 MBytes  6.15 Gbits/sec    2    831 KBytes       
-[  5]   3.00-4.00   sec   714 MBytes  5.99 Gbits/sec    0    875 KBytes       
-[  5]   4.00-5.00   sec   704 MBytes  5.90 Gbits/sec  122    544 KBytes       
-[  5]   5.00-6.00   sec   786 MBytes  6.59 Gbits/sec   10    724 KBytes       
-[  5]   6.00-7.00   sec   774 MBytes  6.49 Gbits/sec    3    909 KBytes       
-[  5]   7.00-8.00   sec   828 MBytes  6.94 Gbits/sec    0   1.02 MBytes       
-[  5]   8.00-9.00   sec   677 MBytes  5.68 Gbits/sec   35    595 KBytes       
-[  5]   9.00-10.00  sec   629 MBytes  5.27 Gbits/sec    0    668 KBytes       
+[  5]   0.00-1.00   sec   725 MBytes  6.07 Gbits/sec   54    612 KBytes       
+[  5]   1.00-2.00   sec   768 MBytes  6.45 Gbits/sec   17    820 KBytes       
+[  5]   2.00-3.00   sec   824 MBytes  6.90 Gbits/sec   22    860 KBytes       
+[  5]   3.00-4.00   sec   913 MBytes  7.66 Gbits/sec   20    702 KBytes       
+[  5]   4.00-5.00   sec   909 MBytes  7.62 Gbits/sec    0    945 KBytes       
+[  5]   5.00-6.00   sec   824 MBytes  6.91 Gbits/sec   18    791 KBytes       
+[  5]   6.00-7.00   sec   768 MBytes  6.44 Gbits/sec   56    550 KBytes       
+[  5]   7.00-8.00   sec   826 MBytes  6.93 Gbits/sec    0    775 KBytes       
+[  5]   8.00-9.00   sec   796 MBytes  6.67 Gbits/sec    0    958 KBytes       
+[  5]   9.00-10.00  sec   722 MBytes  6.06 Gbits/sec    0   1001 KBytes       
 - - - - - - - - - - - - - - - - - - - - - - - - -
 [ ID] Interval           Transfer     Bitrate         Retr
-[  5]   0.00-10.00  sec  7.35 GBytes  6.32 Gbits/sec  241            sender
-[  5]   0.00-10.00  sec  7.35 GBytes  6.32 Gbits/sec                  receiver
+[  5]   0.00-10.00  sec  7.99 GBytes  6.86 Gbits/sec  187            sender
+[  5]   0.00-10.00  sec  7.99 GBytes  6.86 Gbits/sec                  receiver
 
 iperf Done.
 ```
