@@ -53,7 +53,7 @@ And this is a very simple measurement, and according to [this comment](https://g
 - [Measure using PacketRusher](#measure)
   - [Run PacketRusher on VM2](#run_packet_rusher)
   - [Run iPerf3 server on Data Network Gateway (VM-DN)](#run_iperf3_server)
-  - [Try ping and iPerf3 client on VM2](#try_ping_iperf3)
+  - [Try Ping and iPerf3 client on VM2](#try_ping_iperf3)
 - [Results](#results)
   - [Summary](#summary)
   - [Performance of N6 interface only](#n6_performance)
@@ -868,7 +868,7 @@ Then all the commands in the new shell will use the tunnel.
 
 <a id="try_ping_iperf3"></a>
 
-### Try ping and iPerf3 client on VM2
+### Try Ping and iPerf3 client on VM2
 
 Try ping and iperf3 client to the address(`192.168.16.152`) of N6 interface on Data Network Gateway.
 
